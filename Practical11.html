@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic CSS</title>
+    <link rel="stylesheet" href="Practical11.css">
+    <style>
+        /* Element Selector */
+        h1{
+            color: navy;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        /* ID Selector */
+        #intro{
+            color: darkgreen;
+            font-size: 18px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to my Webpage</h1>
+    <p id="intro">This paragraph uses Internal CSS and ID selector</p>
+    <div class="box">
+    <h1>External CSS Selection</h1>
+    <p id="intro">This paragraph uses External CSS , Class selector and percentage width</p>
+    </div>
+    
+    <p style="color: red; font-weight: bold;text-decoration: underline;">This paragraph uses Inline CSS directly inside HTML tag</p>
+</body>
+</html>

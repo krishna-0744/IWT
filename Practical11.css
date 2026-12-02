@@ -1,0 +1,21 @@
+/* Element Selector */
+body{
+    background-color: #f0f0f0;
+    font-size: 16px;
+}
+/* Class Selector */
+.box{
+    background-color: white;
+    width: 80%;
+    padding: 15px;
+    border: 1px solid gray;
+}
+/* Descedent Selector  */
+.box h2{
+    color: #333333;
+    letter-spacing: 2px;
+}
+.box p{
+    line-height: 1.5;
+    font-size: 1.1em;
+}

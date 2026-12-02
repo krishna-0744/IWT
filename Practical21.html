@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Events</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial; margin: 0; background: #eee; }
+header { background: navy; color: white; padding: 20px; text-align: center; }
+.container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+.card { background: white; width: 300px; padding: 15px; border-radius: 8px; }
+img { width: 100%; height: 180px; object-fit: cover; }
+@media(max-width: 600px) {
+    .card { width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<header><h1>ABC College Events</h1></header>
+
+<main class="container">
+    <article class="card">
+        <img src="techfest.webp" alt="Students at a technology festival"
+             loading="lazy" width="300" height="180">
+        <h2>Tech Fest</h2>
+        <p>Explore innovation and technology.</p>
+    </article>
+
+    <article class="card">
+        <img src="sports.webp" alt="College sports event"
+             loading="lazy" width="300" height="180">
+        <h2>Sports Day</h2>
+        <p>Enjoy games and competitions.</p>
+    </article>
+</main>
+
+</body>
+</html>

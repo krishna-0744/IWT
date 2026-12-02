@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial; margin: 0; background: #eee; }
+header { background: navy; color: white; padding: 2vh; text-align: center; }
+.container { display: flex; flex-wrap: wrap; gap: 2%; padding: 2%; }
+.news { background: white; padding: 2%; width: 28%; }
+h2 { font-size: 2vw; }
+
+@media (max-width: 768px) {
+    .news { width: 45%; }
+    h2 { font-size: 4vw; }
+}
+@media (max-width: 480px) {
+    .news { width: 100%; }
+    h2 { font-size: 6vw; }
+}
+</style>
+</head>
+<body>
+<header><h1>Daily News</h1></header>
+<div class="container">
+    <div class="news">
+        <h2>Technology</h2>
+        <p>Latest technology news and updates.</p>
+    </div>
+    <div class="news">
+        <h2>Sports</h2>
+        <p>Get the latest sports headlines.</p>
+    </div>
+    <div class="news">
+        <h2>Education</h2>
+        <p>Updates on colleges and exams.</p>
+    </div>
+</div>
+</body>
+</html>

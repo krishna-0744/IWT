@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="#">Student Portal</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-4">
+    <h2 class="text-center">Welcome Students</h2>
+
+    <div class="row g-3 my-3" id="courses">
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Computer Science</h5>
+                <p>Learn programming and technology.</p>
+                <button class="btn btn-primary">View Course</button>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Assignments</h5>
+                <p>Check your academic tasks.</p>
+                <button class="btn btn-success">View Tasks</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card p-4 mt-4" id="login">
+        <h3>Student Login</h3>
+        <form>
+            <input type="text" class="form-control mb-3"
+                   placeholder="Student ID" required>
+            <input type="password" class="form-control mb-3"
+                   placeholder="Password" required>
+            <button class="btn btn-primary">Login</button>
+        </form>
+    </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3">
+    © 2026 Student Portal
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
